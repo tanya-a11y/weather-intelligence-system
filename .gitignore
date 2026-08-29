@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Build outputs
+frontend/dist/
+frontend/build/
+.vscode/
